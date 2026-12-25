@@ -89,7 +89,7 @@ export default function Home() {
             </div>
             {wrong && (
               <p role="alert" className="mt-2 italic text-[#e8b978]">
-                That is not it. Try again.
+                Uhu...eita na toh!
               </p>
             )}
           </form>
