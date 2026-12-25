@@ -14,7 +14,8 @@ const serif = Cormorant_Garamond({
 });
 const urdu = Noto_Nastaliq_Urdu({ subsets: ["arabic"], weight: "400" });
 
-const QUOTE = "your quote here";
+const QUOTE =
+  "Some things cannot be undone. Some words still deserve to be written.";
 
 export default function Home() {
   const router = useRouter();
